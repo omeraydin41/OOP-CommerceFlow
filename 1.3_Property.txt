@@ -1,0 +1,42 @@
+C# Property (Ozellik) Nedir?
+C# dilinde Property (Ozellik), bir sinif icerisindeki degiskenlere kontrollu erisim saglamak icin kullanilan yapidir.
+
+Property'ler, sinif icerisindeki verilerin okunmasini ve degistirilmesini kontrol eder.
+
+Genellikle private tanimlanan alanlara disaridan kontrollu erisim saglamak amaciyla kullanilir.
+Get ve Set Nedir?
+Property icerisinde kullanilan iki temel anahtar kelimedir.
+- get: Bir degiskenin veya ozelligin degerini okumak icin kullanilir.
+- set: Bir degiskene veya ozellige yeni bir deger atamak icin kullanilir.
+Kod Ornegi
+public class Student
+{
+    private string name;
+
+    public string Name
+    {
+        get { return name; }
+        set { name = value; }
+    }
+}
+
+
+Kodun Aciklamasi
+- private string name: Sinif icerisinde saklanan degiskendir.
+- public string Name: Disaridan erisilebilen Property'dir.
+- get: Name ozelliginin degerini okumayi saglar.
+- set: Name ozelligine yeni deger atanmasini saglar.
+- value: Set araciligiyla gonderilen yeni degeri temsil eder.
+Get ve Set Kullanim Durumlari
+- get ve set: Hem okuma hem degistirme yapilabilir.
+- Sadece get: Yalnizca okuma yapilabilir.
+- Sadece set: Yalnizca deger atamasi yapilabilir.
+Kisaca Ozet
+Property, sinif icerisindeki verilere kontrollu erisim saglar. get veriyi okumak, set ise veriyi degistirmek icin kullanilir.
+
+Bu yapi C# dilindeki kapsulleme (Encapsulation) prensibinin onemli bir parcasidir.
+
+
+otomatýk uygulanan property (Auto-Implemented Property) 
+public int sayý {get;set;}=1;
+baþlangýç deðerinin atanan propery denir.

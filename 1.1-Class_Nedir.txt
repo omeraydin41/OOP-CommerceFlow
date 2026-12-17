@@ -1,0 +1,29 @@
+Sinif Nedir?
+C#'ta Class (Sinif) Nedir?
+1. C# programlama dilinde Class (Sinif), nesne yonelimli programlamanin (OOP) temel yapi taslarindan biridir.
+2. Siniflar, birbiriyle iliskili verilerin ve metotlarin tek bir yapi altinda toplanmasini saglayarak kodun daha duzenli, yonetilebilir ve yeniden kullanilabilir olmasina yardimci olur.
+3. Ortak ozelliklere ve davranislara sahip nesnelerin nasil olusturulacagini tanimlayan sablondur.
+1. Sinifin Temel Amaci
+
+C# icerisinde siniflar temel olarak su amaclarla kullanilir:
+- Verileri bir arada tutmak: Bir nesneye ait bilgilerin ayni yapi icerisinde tanimlanmasini saglar.
+- Davranislari tanimlamak: Nesnenin gerceklestirebilecegi islemleri metotlar araciligiyla belirler.
+- Kod tekrarini azaltmak: Ayni siniftan birden fazla nesne olusturulmasina imkan tanir.
+- Kod organizasyonu saglamak: Ilgili ozellik ve davranislarin belirli bir yapi altinda toplanmasini saglar.
+- Nesne olusturmak: Sinif, nesnelerin olusturulmasi icin bir sablon gorevi gorur.
+
+2. Sinif ve Nesne Arasindaki Iliski
+Sinif ve nesne kavramlari birbiriyle iliskili olmakla birlikte farkli anlamlara sahiptir.
+- Class (Sinif): Bir nesnenin sahip olacagi ozellikleri ve davranislari tanimlayan sablondur.
+- Object (Nesne): Bir siniftan olusturulan ve bellekte yer alan ornektir.
+
+3. Sinifin Temel Bilesenleri
+C# icerisinde bir sinif asagidaki bilesenleri icerebilir:
+- Field (Alan): Sinif icerisinde veri saklamak amaciyla kullanilan degiskenlerdir.
+- Property (Ozellik): Sinifa ait verilere erisilmesini ve bu verilerin kontrol edilmesini saglar.
+- Method (Metot): Sinifin gerceklestirebilecegi islemleri ve davranislari tanimlar.
+- Constructor (Yapici Metot): Siniftan yeni bir nesne olusturulurken calisan ozel metottur.
+- Event (Olay): Sinifin gerceklesen belirli olaylari diger nesnelere bildirmesini saglar.
+Kisaca Ozet
+C# dilinde sinif, nesne yonelimli programlamanin temelini olusturan ve veriler ile bu veriler uzerinde gerceklestirilen islemleri bir araya getiren programlama yapisidir. Siniflar araciligiyla nesneler olusturulur ve yazilim icerisinde duzenli, 
+moduler ve yeniden kullanilabilir bir yapi elde edilir.

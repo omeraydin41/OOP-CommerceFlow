@@ -1,0 +1,38 @@
+﻿C# Access Modifiers (Erisim Belirleyiciler)
+C# dilinde erisim belirleyiciler, siniflarin, metotlarin ve degiskenlerin hangi alanlardan erisilebilir oldugunu belirleyen anahtar kelimelerdir. 
+Temel amaclari veri guvenligini saglamak ve siniflar arasindaki erisimi kontrol etmektir.
+
+C# dilinde 6 temel erisim belirleyici bulunur:
+- public: Her yerden erisilebilir.
+- private: Yalnizca tanimlandigi sinif icerisinden erisilebilir.
+- protected: Tanimlandigi siniftan ve o siniftan turetilen siniflardan erisilebilir.
+- internal: Yalnizca ayni Assembly (derlenmis yazilim birimi) icerisinden erisilebilir.
+- protected internal: Ayni Assembly icerisinden veya farkli Assembly icerisindeki turetilmis siniflardan erisilebilir.
+
+- private protected: Yalnizca ayni Assembly icerisindeki turetilmis siniflardan erisilebilir.
+Onemli Kavramlar
+- Class (Sinif): Nesnelerin ozelliklerini ve davranislarini tanimlayan yapidir.
+- Assembly: C# kodlarinin derlenmesiyle olusan DLL veya EXE gibi yazilim birimidir.
+- Inheritance (Kalim): Bir sinifin baska bir sinifin ozelliklerini ve davranislarini devralmasidir.
+Onemli: public erisimi genisletir, private sinirlar, protected kalitimla, internal ise Assembly sinirlariyla ilgilidir.
+
+
+
+Assembly Nedir?
+C# dilinde Assembly, derlenen kodlarin bir araya getirildigi ve .NET tarafindan kullanilan temel yazilim birimidir.
+
+Daha basit anlatimla, yazdigimiz C# kodlari derlendikten sonra .dll veya .exe uzantili dosyalara donusturulur. Bu dosyalar birer Assembly olarak adlandirilir.
+
+OOP-CommerceFlow bizim Assembly'mizdir.
+Access Modifiers ile Iliskisi
+Ozellikle internal erisim belirleyicisini anlamak icin Assembly kavramini bilmek gerekir.
+- Assembly: Derlenmis yazilim birimidir.
+- internal: Yalnizca ayni Assembly icerisinden erisime izin verir.
+- Farkli Assembly: Genellikle farkli projelerin derlenmesiyle olusan ayri DLL veya EXE dosyalaridir.
+Ornek
+Visual Studio'da iki ayri C# projesi oldugunu dusunelim:
+- Project A → ProjectA.dll
+- Project B → ProjectB.dll
+Project A icerisinde internal olarak tanimlanan bir metoda Project B icerisinden dogrudan erisilemez.
+
+Kisacasi: Assembly, C# kodlarinin derlenmesiyle olusan DLL veya EXE gibi yazilim birimleridir. internal ise erisimi bu birimlerin sinirlari icerisinde tutar.

@@ -1,0 +1,20 @@
+C# Object (Nesne) Nedir?
+C# programlama dilinde Object (Nesne), bir siniftan (Class) uretilen ve o sinifta tanimlanan ozelliklere ve davranislara sahip olan yapidir.
+
+Nesneler, siniflarin somut ornekleridir. Bir sinif sablon gorevi gorurken nesne, bu sablondan olusturulan gercek ornektir.
+1. Nesnenin Temel Amaci
+C# icerisinde nesneler temel olarak su amaclarla kullanilir:
+	- Verileri tutmak: Nesneye ait bilgileri saklar.
+	- Davranislari gerceklestirmek: Sinif icerisinde tanimlanan metotlari kullanir.
+	- Gercek dunyayi modellemek: Araba, ogrenci, urun veya musteri gibi varliklari program icerisinde temsil eder.
+	- Kodun yeniden kullanilmasi: Ayni siniftan birden fazla nesne olusturulmasini saglar.
+	- Bagimsiz veri tasimak: Ayni siniftan uretilen her nesne kendi verilerine sahip olabilir.
+
+2. Sinif ve Nesne Arasindaki Iliski
+	- Class (Sinif): Nesnelerin ozelliklerini ve davranislarini tanimlayan sablondur.
+	- Object (Nesne): Bu sablondan olusturulan somut ornektir.
+
+Ornek:
+Bir araba dusunelim:
+- Araba sinifi (Class): Marka, model, renk ve hiz gibi ozellikleri tanimlar.
+- Araba nesnesi (Object): Bu siniftan olusturulan kirmizi renkli, BMW marka ve 2024 model bir arabadir.
